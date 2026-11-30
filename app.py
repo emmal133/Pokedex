@@ -20,9 +20,10 @@ data = json.load(pokedex)
 # Develop a function that creates a new list of pokemon based on the type the user searched for. If no pokemon was found of that type inform the user
 type=input("What type of pokemon?(Steel, Grass, Poison, Fire, Flying, Water, Bug, Normal, Electric, Ground, Fighting, Psychic, Rock, Steel, Ice, Ghost, Fairy, Dragon, Dark):")
 for pokemon in data:
-    for stuff in pokemon['type']:
-        if stuff == type:
-            print(pokemon["name"])
+    if type.title() in pokemon["type"]:
+        print(pokemon["name"])
+    else:
+        print("This type doesn't exist")
 #Develop a function to find all pokemon matching the name the user searched for. Ex. if "Char" return Charmander, Charmeleon and Charizard. Make the user aware if no pokemon was found. 
 
 
