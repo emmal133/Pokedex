@@ -16,11 +16,14 @@ data = json.load(pokedex)
     if language=="chinese":
         print(pokemon["name"]["chinese"])
     if language=="french":
-        print(pokemon["name"]["french"]) """
+        print(pokemon["name"][ "french"]) """
 # Develop a function that creates a new list of pokemon based on the type the user searched for. If no pokemon was found of that type inform the user
 type=input("What type of pokemon?(Steel, Grass, Poison, Fire, Flying, Water, Bug, Normal, Electric, Ground, Fighting, Psychic, Rock, Steel, Ice, Ghost, Fairy, Dragon, Dark):")
+
 for pokemon in data:
-    if type.title() in pokemon["type"]:
+    pokemon=[]
+    pokemon.append
+    if type.title() in pokemon['type']:
         print(pokemon["name"])
     else:
         print("This type doesn't exist")
