@@ -28,7 +28,7 @@ data = json.load(pokedex)
     else:
         print("This type doesn't exist") """
 #Develop a function to find all pokemon matching the name the user searched for. Ex. if "Char" return Charmander, Charmeleon and Charizard. Make the user aware if no pokemon was found. 
-
+question=input("What name will you input to see what pokemons you get?")
 
 #Based on user input, show all moves that a pokemon could learn based on their type. For example, if Charizard is fire/fyling, show all fire and flying moves. HINT import the moves.json file too!
 poke=open("./moves.json",encoding="utf8")
