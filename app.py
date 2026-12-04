@@ -18,21 +18,25 @@ data = json.load(pokedex)
     if language=="french":
         print(pokemon["name"][ "french"]) """
 # Develop a function that creates a new list of pokemon based on the type the user searched for. If no pokemon was found of that type inform the user
-""" type=input("What type of pokemon?(Grass, Poison, Fire, Flying, Water, Bug, Normal, Electric, Ground, Fighting, Psychic, Rock, Steel, Ice, Ghost, Fairy, Dragon, Dark):")
- """
-""" for pokemon in data:
+type=input("What type of pokemon?(Grass, Poison, Fire, Flying, Water, Bug, Normal, Electric, Ground, Fighting, Psychic, Rock, Steel, Ice, Ghost, Fairy, Dragon, Dark):")
+for pokemon in data:
     pokemon=[]
     pokemon.append
-    if type.title() in pokemon['type']:
+    if type.title() in pokemon["type"]:
         print(pokemon["name"])
     else:
-        print("This type doesn't exist") """
+        print("This type doesn't exist")
 #Develop a function to find all pokemon matching the name the user searched for. Ex. if "Char" return Charmander, Charmeleon and Charizard. Make the user aware if no pokemon was found. 
 question=input("What name will you input to see what pokemons you get?")
 
 #Based on user input, show all moves that a pokemon could learn based on their type. For example, if Charizard is fire/fyling, show all fire and flying moves. HINT import the moves.json file too!
 poke=open("./moves.json",encoding="utf8")
 info=json.load(poke)
-moves=input("What pokemon's moves do you want to see?")
-for pokemon in data:
-    print (moves)
+def move():
+    moves=input("What pokemon's moves do you want to see?")
+    for pokemon in info:
+        if poke in info:
+            if poke['type'] in pokemon["type"]:
+                print(moves["ename"])
+        break
+move()
